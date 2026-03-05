@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 97%;
+    --foreground: 150 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 12%;
+
+    --primary: 152 52% 24%;
+    --primary-foreground: 40 20% 97%;
+
+    --secondary: 37 55% 48%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 40 15% 92%;
+    --muted-foreground: 150 10% 42%;
+
+    --accent: 37 55% 48%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: 152 52% 24%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 152 52% 24%;
+    --sidebar-foreground: 40 20% 97%;
+    --sidebar-primary: 37 55% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 152 45% 30%;
+    --sidebar-accent-foreground: 40 20% 97%;
+    --sidebar-border: 152 40% 20%;
+    --sidebar-ring: 37 55% 48%;
+
+    /* Custom tokens */
+    --success: 152 60% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 37 90% 55%;
+    --warning-foreground: 37 90% 18%;
+    --info: 210 60% 50%;
+    --info-foreground: 0 0% 100%;
+
+    /* Rubric levels */
+    --level-1: 0 65% 55%;
+    --level-2: 25 85% 55%;
+    --level-3: 152 50% 40%;
+    --level-4: 37 70% 50%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(152, 52%, 24%) 0%, hsl(152, 45%, 32%) 50%, hsl(37, 55%, 48%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(40, 20%, 97%) 100%);
+    --shadow-card: 0 4px 24px -4px hsl(152 30% 20% / 0.08);
+    --shadow-elevated: 0 12px 40px -8px hsl(152 30% 20% / 0.15);
+  }
+
+  .dark {
+    --background: 150 20% 8%;
+    --foreground: 40 20% 95%;
+    --card: 150 18% 12%;
+    --card-foreground: 40 20% 95%;
+    --popover: 150 18% 12%;
+    --popover-foreground: 40 20% 95%;
+    --primary: 152 52% 40%;
+    --primary-foreground: 150 20% 8%;
+    --secondary: 37 55% 48%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 150 15% 16%;
+    --muted-foreground: 40 10% 60%;
+    --accent: 37 55% 48%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 15% 18%;
+    --input: 150 15% 18%;
+    --ring: 152 52% 40%;
+    --sidebar-background: 150 20% 6%;
+    --sidebar-foreground: 40 20% 95%;
+    --sidebar-primary: 37 55% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 15% 14%;
+    --sidebar-accent-foreground: 40 20% 95%;
+    --sidebar-border: 150 15% 14%;
+    --sidebar-ring: 37 55% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+}

@@ -1,0 +1,10 @@
+project_id = "jkftweegxsbxnexsgzmw"
+
+[functions.generate-suggestions]
+verify_jwt = false
+
+[functions.analyze-stallings]
+verify_jwt = false
+
+[functions.transcribe]
+verify_jwt = false
